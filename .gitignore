@@ -1,0 +1,5 @@
+echo "node_modules/
+*.log
+.env
+.DS_Store
+test-files/" > .gitignore
